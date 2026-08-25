@@ -12,7 +12,7 @@ There are plenty of resources on the web, but here are two to get started:
 <details>
 <summary><b>Answer</b></summary>
 
-Depending on the setup, some dashboard panels like Memory Usage may have missing data due to labels like `container` not being found or populated. The following provides a quick workaround for the more common panels.
+Depending on the setup, some dashboard panels like Memory Usage may have missing data due a missing `container` label not being found or populated from cAdvisor metrics. The following provides a quick workaround for the more common panels.
 
 📈 **<ins>Memory Usage</ins>**
 
@@ -55,6 +55,8 @@ sum(
 ```
 
 📈 **<ins>Open File Descriptors</ins>**
+
+**NOTE:** This one should now be fixed in the strimzi-cluster 0.3.0 version of the chart since it is not a cAdvisor metric. It's kept here only for historical reference.
 
 Replace:
 
