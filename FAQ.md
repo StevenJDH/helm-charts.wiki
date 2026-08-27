@@ -76,3 +76,10 @@ sum(
 ```
 
 </details>
+
+#### How can I delete a stuck Strimzi CR?
+<details>
+<summary><b>Answer</b></summary>
+
+Edit the CR's definition in the cluster, and remove the section called `finalizers`. Usually when this is needed, it will delete itself after you remove this section and anything else that was pending in relation to this, for example, a CRD pending removal which was blocked by this CR.
+</details>
